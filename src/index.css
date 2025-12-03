@@ -1,8 +1,8 @@
 :root {
     line-height: 1.2;
     color-scheme: light dark;
-    color: rgba(255, 255, 255, 0.87);
-    background-color: #ffffff;
+    color: rgba(0, 0, 0, 0.87);
+    background-color: #eaebed;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
